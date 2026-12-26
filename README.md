@@ -4,45 +4,29 @@ Bacharel em Engenharia Química pela Universidade Federal Fluminense (UFF),
 graduando em Matemática pela Universidade Federal de Juiz de Fora (UFJF)
 e estudante de Ciência de Dados.
 
-Tenho interesse na aplicação da Matemática, da Estatística e da
-Programação à resolução de problemas e à análise de dados.
+Tenho especial interesse na integração entre Matemática, Estatística
+e Computação, explorando suas aplicações na análise de dados,
+na modelagem matemática e na resolução de problemas.
 
 ## Formação complementar
 
-- GCI World — University of Tokyo (2026)
+- GCI World — University of Tokyo
 - Bootcamp de Ciência de Dados — IGTI
 - Fundamentos do Desenvolvimento Web — Trybe
 
 ## Tecnologias e conhecimentos
 
-- Python
-- SQL
-- R
-- NumPy, Pandas e Matplotlib
+**Linguagens:** Python, SQL, R e JavaScript.
+
+**Bibliotecas:** NumPy, Pandas, Matplotlib e Seaborn.
+
+**Áreas de estudo:**
 - Probabilidade e Estatística
 - Análise exploratória de dados
+- Simulação computacional
 - Machine Learning
-- Git e GitHub
 
-## Projetos selecionados
-
-### Estimativa de π pelo Método de Monte Carlo
-
-Simulação computacional em Python, explorando probabilidade
-geométrica, convergência e variabilidade estatística.
-
-[Visualizar projeto](https://github.com/matheusschittini/estimativa-pi-monte-carlo)
-
-### Análise exploratória dos resultados de Matemática do ENEM 2025
-
-Análise de desempenho utilizando NumPy e microdados oficiais do INEP.
-
-[Visualizar projeto](https://github.com/matheusschittini/enem-2025-mathematics-numpy)
-
-## Atualmente
-
-Aprofundando meus conhecimentos em Ciência de Dados,
-Estatística Aplicada e SQL por meio de estudos e projetos independentes.
+**Ferramentas:** Google Colab, Jupyter Notebook, VS Code, Git e GitHub.
 
 ## Contato
 
